@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  z-image-turbo:
+    build: .
+    container_name: z-image-turbo
+    ports:
+      - "7860:7860"
+    environment:
+      - ZIMAGE_API_URL=${ZIMAGE_API_URL:-https://z-api.aioec.tech}
+      - ZIMAGE_API_TOKEN=${ZIMAGE_API_TOKEN}
+    volumes:
+      - ./generated_images:/app/generated_images
+    restart: unless-stopped

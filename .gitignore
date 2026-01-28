@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment variables
+.env
+
+# Logs
+logs/
+*.log
+
+# Generated images
+generated_images/*.png
+generated_images/*.jpg
+generated_images/*.jpeg
+!generated_images/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+data/.ipynb_checkpoints/README-checkpoint.md
+.env-gemini.example
+app-gemai.py
+.ipynb_checkpoints/app-checkpoint.py
+.ipynb_checkpoints/fastapi_server-checkpoint.py
+.claude/settings.local.json
+.ipynb_checkpoints/client-checkpoint.py
+.ipynb_checkpoints/test_aspect_ratio-checkpoint.py
+.ipynb_checkpoints/Untitled-checkpoint.ipynb
+.ipynb_checkpoints/worker-checkpoint.js
